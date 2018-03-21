@@ -6,4 +6,4 @@ $ git clone --recursive https://github.com/JonGabilondoAngulo/Organismo-Web.git
 
 Access https://JonGabilondoAngulo.github.io.
 
-Use Chrome. Install the CORS extension.
+Use Chrome. Install and enable the CORS extension.
