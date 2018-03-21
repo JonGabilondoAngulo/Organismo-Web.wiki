@@ -8,7 +8,7 @@ Access https://JonGabilondoAngulo.github.io.
 
 Use Chrome. Install and enable the CORS extension.
 
-## Connecting to iDevice
+## Connecting Modes
 
 * ### Using WIFI
    Enter the IP of the iDevice in the URL field.
@@ -36,7 +36,7 @@ Download the project from Github.
 
 Select an example App from the project.
 
-Once installed and running on the iDevice it will responds to WebSockets requests in port 5567.
+Once the App is installed and running on the iDevice, a WebSockets server will respond to requests in port 5567.
 
 ## Connect to iDevice
 
