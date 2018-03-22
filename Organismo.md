@@ -36,7 +36,7 @@ Download the project from Github.
 
 Select an example App from the project.
 
-Once the App is installed and running on the iDevice, a WebSockets server will respond to requests in port 5567.
+Once the App is installed and running on the iDevice, a WebSocket server will respond to requests in port 5567.
 
 ## Connect to iDevice
 
