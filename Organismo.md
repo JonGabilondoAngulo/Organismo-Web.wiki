@@ -22,7 +22,7 @@ Use Chrome. Install and enable the CORS extension.
 
 ## Using WDA Driver
 
-Download the project from Github.
+Download the project from Github. https://github.com/facebook/WebDriverAgent 
 
 Follow instructions to build the project.
 
