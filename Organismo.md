@@ -22,7 +22,7 @@ Use Chrome. Install and enable the CORS extension.
 
 ## Using WDA Driver
 
-Download the project from Github. https://github.com/facebook/WebDriverAgent 
+Download the project from Github. https://github.com/facebook/WebDriverAgent  
 
 Follow instructions to build the project.
 
@@ -32,7 +32,7 @@ Once installed and running on the iDevice it will respond to REST calls in port 
 
 ## Using Organismo Driver
 
-Download the project from Github.
+Download the project from Github. https://github.com/JonGabilondoAngulo/Organismo-iOS
 
 Select an example App from the project.
 
