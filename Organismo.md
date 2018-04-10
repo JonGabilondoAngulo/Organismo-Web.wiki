@@ -34,7 +34,7 @@ Once installed and running on the iDevice it will respond to REST calls in port 
 
 Download the project from Github. https://github.com/JonGabilondoAngulo/Organismo-iOS
 
-Select an example App from the project.
+Select an example App from the project and run it.
 
 Once the App is installed and running on the iDevice, a WebSocket server will respond to requests in port 5567.
 
